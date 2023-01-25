@@ -16,4 +16,4 @@ The Data Analysis process involves:
 
      Gathering, cleaning, analyzing, and mining data to interpret results. 
 
-Communicating the findings in ways that impact decision-making. 
+     Communicating the findings in ways that impact decision-making. 
