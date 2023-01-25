@@ -44,20 +44,31 @@ In order to play this role successfully, Data Analysts need a mix of technical, 
      a good Data Analyst.  
 
 data structure
-     structured
-          floows rigid format can be organized into rows and cols
-     semi-structured
-          mix of data that has consistent characteristic and data that does not conform to rigid stuctured
-          也就是两个data有一部分相互连接，一部分不是，就像SQL的foreign key
-     unstructured
-          data that is complex and mostly qualitative information that cannot be structured in to rows and cols
+     * structured
+          * floows rigid format can be organized into rows and cols
+     * semi-structured
+          * mix of data that has consistent characteristic and data that does not conform to rigid stuctured
+          * 也就是两个data有一部分相互连接，一部分不是，就像SQL的foreign key
+     * unstructured
+          * data that is complex and mostly qualitative information that cannot be structured in to rows and cols
 
 data analyst ecosystem language
-     query languages
-          SQL for manipulating data
-     programming language
-          python, R, Java for developing data app
-     shell and scripting language
-          for repetitive tasks
+     * query languages
+          * SQL for manipulating data
+     * programming language
+          * python, R, Java for developing data app
+     * shell and scripting language
+          * for repetitive tasks
 
+The different types of Data Repositories include: 
 
+     * Databases, which can be relational or non-relational, each following a set of organizational principles, 
+       the types of data they can store, and the tools that can be used to query, organize, and retrieve data.
+
+     * Data Warehouses, that consolidate incoming data into one comprehensive storehouse.  
+
+     * Data Marts, that are essentially sub-sections of a data warehouse, built to isolate data for a particular business function or use case. 
+
+     * Data Lakes, that serve as storage repositories for large amounts of structured, semi-structured, and unstructured data in their native format. 
+
+     * Big Data Stores, that provide distributed computational and storage infrastructure to store, scale, and process very large data sets.
