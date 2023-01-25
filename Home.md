@@ -67,8 +67,16 @@ The different types of Data Repositories include:
 
      * Data Warehouses, that consolidate incoming data into one comprehensive storehouse.  
 
-     * Data Marts, that are essentially sub-sections of a data warehouse, built to isolate data for a particular business function or use case. 
+     * Data Marts, that are essentially sub-sections of a data warehouse, built to isolate data for a particular 
+       business function or use case. 
 
-     * Data Lakes, that serve as storage repositories for large amounts of structured, semi-structured, and unstructured data in their native format. 
+     * Data Lakes, that serve as storage repositories for large amounts of structured, semi-structured, and 
+       unstructured data in their native format. 
 
-     * Big Data Stores, that provide distributed computational and storage infrastructure to store, scale, and process very large data sets.
+     * Big Data Stores, that provide distributed computational and storage infrastructure to store, scale, 
+       and process very large data sets.
+
+STEPS FOR raw data into analysis
+     1. Extracting data from source locations.
+     2. Transforming raw data by cleaning, enriching, standardizing, and validating it.
+     3. Loading the processed data into a destination system or data repository.
