@@ -77,6 +77,7 @@ The different types of Data Repositories include:
        and process very large data sets.
 
 STEPS FOR raw data into analysis
+
      *  Extracting data from source locations.
 
      *  Transforming raw data by cleaning, enriching, standardizing, and validating it.
