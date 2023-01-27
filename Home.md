@@ -104,3 +104,15 @@ Transformation of raw data includes the tasks you undertake to:
 
      * Enrich data, which involves considering additional data points that could add value to the existing data set 
        and lead to a more meaningful analysis.
+
+Statistical Analysis can be:
+
+     * Descriptive; that which provides a summary of what the data represents. Common measures include Central Tendency, Dispersion, 
+       and Skewness.
+
+     * Inferential; that which involves making inferences, or generalizations, about data. Common measures include 
+        Hypothesis Testing, Confidence Intervals, and Regression Analysis.
+
+Data Mining
+     *  is the process of extracting knowledge from data. It involves the use of pattern recognition technologies, statistical 
+        analysis, and mathematical techniques, in order to identify correlations, patterns, variations, and trends in data. 
