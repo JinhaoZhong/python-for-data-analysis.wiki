@@ -114,5 +114,6 @@ Statistical Analysis can be:
         Hypothesis Testing, Confidence Intervals, and Regression Analysis.
 
 Data Mining
+
      *  is the process of extracting knowledge from data. It involves the use of pattern recognition technologies, statistical 
         analysis, and mathematical techniques, in order to identify correlations, patterns, variations, and trends in data. 
