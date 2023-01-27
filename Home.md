@@ -44,6 +44,7 @@ In order to play this role successfully, Data Analysts need a mix of technical, 
      a good Data Analyst.  
 
 data structure
+
      * structured
            * floows rigid format can be organized into rows and cols
 
