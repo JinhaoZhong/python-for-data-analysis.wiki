@@ -45,12 +45,14 @@ In order to play this role successfully, Data Analysts need a mix of technical, 
 
 data structure
      * structured
-           floows rigid format can be organized into rows and cols
+           * floows rigid format can be organized into rows and cols
+
      * semi-structured
-           mix of data that has consistent characteristic and data that does not conform to rigid stuctured
-           也就是两个data有一部分相互连接，一部分不是，就像SQL的foreign key
+           * mix of data that has consistent characteristic and data that does not conform to rigid stuctured
+           * 也就是两个data有一部分相互连接，一部分不是，就像SQL的foreign key
+
      * unstructured
-           data that is complex and mostly qualitative information that cannot be structured in to rows and cols
+           * data that is complex and mostly qualitative information that cannot be structured in to rows and cols
 
 data analyst ecosystem language
      * query languages
