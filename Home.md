@@ -83,3 +83,18 @@ STEPS FOR raw data into analysis
      *  Transforming raw data by cleaning, enriching, standardizing, and validating it.
 
      *  Loading the processed data into a destination system or data repository.
+
+Transformation of raw data includes the tasks you undertake to:
+
+     * Structurally manipulate and combine the data using Joins and Unions.
+
+     * Normalize data, that is, clean the database of unused and redundant data.
+
+     * Denormalize data, that is, combine data from multiple tables into a single table so that it can be queried faster. 
+
+     * Clean data, which involves profiling data to uncover quality issues, visualizing data to spot outliers, 
+       and fixing issues such as missing values, duplicate data, irrelevant data, inconsistent formats, syntax errors, 
+       and outliers.
+
+     * Enrich data, which involves considering additional data points that could add value to the existing data set 
+       and lead to a more meaningful analysis.
