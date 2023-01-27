@@ -56,10 +56,13 @@ data structure
            * data that is complex and mostly qualitative information that cannot be structured in to rows and cols
 
 data analyst ecosystem language
+
      * query languages
           * SQL for manipulating data
+
      * programming language
           * python, R, Java for developing data app
+
      * shell and scripting language
           * for repetitive tasks
 
