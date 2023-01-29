@@ -115,5 +115,9 @@ Statistical Analysis can be:
 
 Data Mining
 
-     *  is the process of extracting knowledge from data. It involves the use of pattern recognition technologies, statistical 
-        analysis, and mathematical techniques, in order to identify correlations, patterns, variations, and trends in data. 
+     *  is the process of extracting knowledge from data. It involves the use of pattern recognition technologies, 
+        statistical analysis, and mathematical techniques, in order to identify correlations, patterns, variations, 
+        and trends in data. 
+
+Data visualization is the discipline of communicating information through the use of visual elements such as graphs, 
+charts, and maps. The goal of visualizing data is to make information easy to comprehend, interpret, and retain. 
