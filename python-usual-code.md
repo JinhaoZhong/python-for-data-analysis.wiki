@@ -10,4 +10,11 @@ eg: class circle(radius, color):
 create obj: redcir=circle(6,red)  
 redcir.radius=1  ##then radius=1
 
+# read/open file
+open file:  
+with open("C:/Users/ZJH_8/Desktop/tmp.txt","r") as f1:  
+    file=f1.read()  
+print(f1.closed)  
+print(file)  
+
 Exception Handling  
